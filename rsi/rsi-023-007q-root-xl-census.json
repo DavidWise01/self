@@ -1,0 +1,73 @@
+{
+  "root": "XL",
+  "sequence": "RSI-023 · 007Q",
+  "coordinates": 40,
+  "ternary_population": "12157665459056928801",
+  "adjacent_difference_formula": "N(k) = 3 * C(39,k) * 2^k",
+  "adjacent_difference_counts": [
+    "3",
+    "234",
+    "8892",
+    "219336",
+    "3948048",
+    "55272672",
+    "626423616",
+    "5906279808",
+    "47250238464",
+    "325501642752",
+    "1953009856512",
+    "10297688334336",
+    "48055878893568",
+    "199616727711744",
+    "741433560072192",
+    "2471445200240640",
+    "7414335600721920",
+    "20062319860776960",
+    "49041226326343680",
+    "108406921352970240",
+    "216813842705940480",
+    "392329810610749440",
+    "641994235544862720",
+    "949034956892405760",
+    "1265379942523207680",
+    "1518455931027849216",
+    "1635260233414606848",
+    "1574695039584436224",
+    "1349738605358088192",
+    "1023939631650963456",
+    "682626421100642304",
+    "396363728381018112",
+    "198181864190509056",
+    "84077154505064448",
+    "29674289825316864",
+    "8478368521519104",
+    "1884081893670912",
+    "305526793568256",
+    "32160715112448",
+    "1649267441664"
+  ],
+  "regulator": {
+    "refuse": "12157664359545301025",
+    "hold": "1099511627775",
+    "accept": "1",
+    "total": "12157665459056928801"
+  },
+  "polarity_mirror": {
+    "complementary_pairs": "6078832729528464400",
+    "fixed_points": 1
+  },
+  "temporal_clock": {
+    "ticks_per_cycle": 360,
+    "phase_index": "Z/360Z",
+    "clock_is_separate_from_ternary_coordinates": true,
+    "combined_phase_configurations": "4376759565260494368360"
+  },
+  "assertions": {
+    "population_sum": true,
+    "regulator_partition": true,
+    "mirror_pair_conservation": true,
+    "adjacent_difference_sum": true,
+    "clock_product": true
+  },
+  "scope": "Exact arithmetic and closed-form census verification; not individual execution of all 3^40 vectors, not live clock operation, and not validation of the historical RSI harness."
+}
