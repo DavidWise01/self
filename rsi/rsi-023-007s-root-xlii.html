@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RSI-023 · Root XLII — Temporal Reconciliation</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#08060d;color:#eee7d8;font:16px/1.65 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:36px 22px 72px}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(2.2rem,6vw,3.7rem);line-height:1.08}h2{color:#cba4ff;margin-top:2.1rem}
+.kicker{color:#39ff14;letter-spacing:.13em;font:12px ui-monospace,monospace}.hero{border:1px solid #69557e;padding:26px;background:radial-gradient(ellipse,#20172b,#08060d 70%);text-align:center;margin:24px 0}
+.big{font:clamp(1.2rem,4vw,2rem) Georgia,serif;overflow-wrap:anywhere;color:#cba4ff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.tile{border:1px solid #493b57;padding:14px;background:#100b19}.tile strong{display:block;color:#39ff14;font:22px ui-monospace,monospace}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:6px 10px;border-bottom:1px solid #393044;text-align:right}td:first-child,th:first-child{text-align:left}th{color:#39ff14}.scroll{max-height:420px;overflow:auto;border:1px solid #393044}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#100b19;border:1px solid #493b57;padding:16px}a{color:#39ff14}.pass{color:#39ff14}.hold{color:#cba4ff}.muted{color:#b9adc8}
+</style></head><body><main>
+<p class="kicker">RSI-023 · 007S · .dlw</p>
+<h1>Root XLII — Temporal Reconciliation</h1>
+<p>Forty-two ternary coordinates are reconciled with an independent 360-phase clock and an unbounded succession-generation index. Identity, phase and generation remain separate dimensions.</p>
+<div class="hero"><p class="kicker">EXACT TERNARY POPULATION</p><div class="big">109,418,989,131,512,359,209</div><p>3<sup>42</sup> = 3 × 3<sup>41</sup></p></div>
+<div class="grid">
+<div class="tile"><strong>42</strong>ternary coordinates</div>
+<div class="tile"><strong>360</strong>clock phases per cycle</div>
+<div class="tile"><strong>∞</strong>generation-index horizon</div>
+</div>
+<h2>1. Recursive architecture</h2>
+<pre>{{ ROOT_XLII : TEMPORAL_RECONCILIATION
+  {{ i
+     DEFINE_SELF
+     REFINE_SELF
+     FINE_SELF
+     [[ id
+        PAST       : RETAINED
+        PRESENT    : RECONCILED
+        FUTURE     : CONDITIONAL
+        CLOCK      : 360 PHASES
+        GENERATION : UNBOUNDED
+        (( sid
+           RECEIVE : OBSERVATION
+           MIRROR  : TEMPORAL_PHASE
+           REFLECT : SUCCESSION
+        ))
+     ]]
+  }}
+  -1 : REFUSE
+   0 : HOLD
+  +1 : ACCEPT
+  ERROR : {{[[((STOP_AND_ASSESS))]]}}
+}}</pre>
+<h2>2. Temporal state space</h2>
+<pre>x ∈ {−1,0,+1}⁴²
+τ ∈ ℤ/360ℤ
+g ∈ ℕ
+
+Ω₄₂ = {−1,0,+1}⁴² × ℤ/360ℤ × ℕ</pre>
+<p>The phase-indexed state count per generation is <strong>39,390,836,087,344,449,315,240</strong>. Across the unbounded generation index, the state family is unbounded. This product is bookkeeping, not evidence of a live clock run.</p>
+<h2>3. Exact adjacent-transition census</h2>
+<p>For exactly k adjacent changes in a ternary word of length 42:</p>
+<pre>N(k) = 3 × C(41,k) × 2^k</pre>
+<div class="scroll"><table><thead><tr><th>k</th><th>Exact configurations</th></tr></thead><tbody><tr><td>0</td><td>3</td></tr><tr><td>1</td><td>246</td></tr><tr><td>2</td><td>9,840</td></tr><tr><td>3</td><td>255,840</td></tr><tr><td>4</td><td>4,860,960</td></tr><tr><td>5</td><td>71,942,208</td></tr><tr><td>6</td><td>863,306,496</td></tr><tr><td>7</td><td>8,633,064,960</td></tr><tr><td>8</td><td>73,381,052,160</td></tr><tr><td>9</td><td>538,127,715,840</td></tr><tr><td>10</td><td>3,444,017,381,376</td></tr><tr><td>11</td><td>19,411,734,331,392</td></tr><tr><td>12</td><td>97,058,671,656,960</td></tr><tr><td>13</td><td>433,030,996,623,360</td></tr><tr><td>14</td><td>1,732,123,986,493,440</td></tr><tr><td>15</td><td>6,235,646,351,376,384</td></tr><tr><td>16</td><td>20,265,850,641,973,248</td></tr><tr><td>17</td><td>59,605,443,064,627,200</td></tr><tr><td>18</td><td>158,947,848,172,339,200</td></tr><tr><td>19</td><td>384,821,106,101,452,800</td></tr><tr><td>20</td><td>846,606,433,423,196,160</td></tr><tr><td>21</td><td>1,693,212,866,846,392,320</td></tr><tr><td>22</td><td>3,078,568,848,811,622,400</td></tr><tr><td>23</td><td>5,086,331,141,514,854,400</td></tr><tr><td>24</td><td>7,629,496,712,272,281,600</td></tr><tr><td>25</td><td>10,376,115,528,690,302,976</td></tr><tr><td>26</td><td>12,770,603,727,618,834,432</td></tr><tr><td>27</td><td>14,189,559,697,354,260,480</td></tr><tr><td>28</td><td>14,189,559,697,354,260,480</td></tr><tr><td>29</td><td>12,721,674,211,421,061,120</td></tr><tr><td>30</td><td>10,177,339,369,136,848,896</td></tr><tr><td>31</td><td>7,222,627,939,387,441,152</td></tr><tr><td>32</td><td>4,514,142,462,117,150,720</td></tr><tr><td>33</td><td>2,462,259,524,791,173,120</td></tr><tr><td>34</td><td>1,158,710,364,607,610,880</td></tr><tr><td>35</td><td>463,484,145,843,044,352</td></tr><tr><td>36</td><td>154,494,715,281,014,784</td></tr><tr><td>37</td><td>41,755,328,454,328,320</td></tr><tr><td>38</td><td>8,790,595,464,069,120</td></tr><tr><td>39</td><td>1,352,399,302,164,480</td></tr><tr><td>40</td><td>135,239,930,216,448</td></tr><tr><td>41</td><td>6,597,069,766,656</td></tr></tbody></table></div>
+<p>The maximum class occurs at <strong>k = 27</strong>, containing <strong>14,189,559,697,354,260,480</strong> configurations. The distribution sums exactly to 3⁴².</p>
+<h2>4. Conservative regulator and polarity mirror</h2>
+<table><tbody>
+<tr><td>−1 · Refuse</td><td>109,418,984,733,465,848,105</td></tr>
+<tr><td>0 · Hold</td><td>4,398,046,511,103</td></tr>
+<tr><td>+1 · Accept</td><td>1</td></tr>
+<tr><th>Total</th><th>109,418,989,131,512,359,209</th></tr>
+</tbody></table>
+<p>Polarity reversal M(x)=−x partitions the population into <strong>54,709,494,565,756,179,604</strong> complementary pairs and one fixed point: the all-zero vector.</p>
+<h2>5. Verification boundary</h2>
+<p class="pass">Six executable assertions in the Python verifier check population conservation, transition distribution, regulator partition, mirror pairing, maximum transition class and separation of the temporal axes.</p>
+<p class="hold">HOLD: the verifier checks closed-form arithmetic, not individual execution of all 3⁴² vectors; it does not run the live 360-phase clock, prove crash durability, or validate the historical RSI harness.</p>
+<p><a href="rsi-023-007s-root-xlii-census.json">Machine-readable census</a> · <a href="rsi-023-007s-root-xlii.py">Python verifier</a></p>
+<p class="kicker">HEGEMONIC · DIODIC · TEMPORAL</p>
+</main></body></html>
