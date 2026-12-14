@@ -1,0 +1,73 @@
+{
+  "schema": "rsi023-root-xli-census-v1",
+  "root": "XLI",
+  "sequence": "RSI-023 · 007R",
+  "coordinate_count": 41,
+  "ternary_population": "36472996377170786403",
+  "adjacent_transition_formula": "N(k) = 3 * C(40,k) * 2^k",
+  "adjacent_transition_counts": [
+    "3",
+    "240",
+    "9360",
+    "237120",
+    "4386720",
+    "63168768",
+    "736968960",
+    "7159127040",
+    "59062798080",
+    "420002119680",
+    "2604013142016",
+    "14203708047360",
+    "68651255562240",
+    "295728485498880",
+    "1140667015495680",
+    "3954312320385024",
+    "12357226001203200",
+    "34890991062220800",
+    "89165866047897600",
+    "206489374005657600",
+    "433627685411880960",
+    "825957496022630400",
+    "1426653856766361600",
+    "2233023427982131200",
+    "3163449856308019200",
+    "4049215816074264576",
+    "4672172095470305280",
+    "4845215506413649920",
+    "4499128684526960640",
+    "3723416842367139840",
+    "2730505684402569216",
+    "1761616570582302720",
+    "990909320952545280",
+    "480440882886082560",
+    "197828598835445760",
+    "67826948172152832",
+    "18840818936709120",
+    "4073690580910080",
+    "643214302248960",
+    "65970697666560",
+    "3298534883328"
+  ],
+  "maximum_transition_class": {
+    "k": 27,
+    "count": "4845215506413649920"
+  },
+  "conservative_regulator": {
+    "refuse": "36472994178147530851",
+    "hold": "2199023255551",
+    "accept": "1",
+    "total": "36472996377170786403"
+  },
+  "polarity_mirror": {
+    "complementary_pairs": "18236498188585393201",
+    "fixed_points": 1
+  },
+  "temporal_axes": {
+    "clock_phase_count": 360,
+    "phase_space": "Z/360Z",
+    "generation_index": "N (unbounded)",
+    "phase_indexed_states_per_generation": "13130278695781483105080",
+    "total_states_over_all_generations": "unbounded"
+  },
+  "qualification_boundary": "Closed-form exact arithmetic; not individual enumeration of all 3^41 vectors, not live 360-tick execution, and not validation of the historical RSI harness."
+}
