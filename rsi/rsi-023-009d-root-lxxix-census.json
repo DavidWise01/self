@@ -1,0 +1,17 @@
+{
+  "root": 79,
+  "population": "49269609804781974438694403402127765867",
+  "refuse": "49269609804781369975784596087540412779",
+  "hold": "604462909807314587353087",
+  "accept": "1",
+  "mirror_pairs": "24634804902390987219347201701063882933",
+  "peak": "4703533639748742421386231237775982592",
+  "peak_indices": [
+    52
+  ],
+  "checks": 740524,
+  "cases": 7260,
+  "faceChecks": 355740,
+  "next": "147808829414345923316083210206383297601",
+  "scope": "Exact bounded integer periodic cochains; one redundant self-comparison per face counted separately; no general cohomology or durable custody."
+}
