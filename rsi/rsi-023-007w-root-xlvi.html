@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RSI-023 · Root XLVI — Lineage Finality</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#08060d;color:#eee7d8;font:16px/1.65 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:36px 22px 72px}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(2.2rem,6vw,3.7rem);line-height:1.08}h2{color:#cba4ff;margin-top:2.1rem}
+.kicker{color:#39ff14;letter-spacing:.13em;font:12px ui-monospace,monospace}.hero{border:1px solid #69557e;padding:26px;background:radial-gradient(ellipse,#20172b,#08060d 70%);text-align:center;margin:24px 0}
+.big{font:clamp(1.2rem,4vw,2rem) Georgia,serif;overflow-wrap:anywhere;color:#cba4ff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.tile{border:1px solid #493b57;padding:14px;background:#100b19}.tile strong{display:block;color:#39ff14;font:22px ui-monospace,monospace}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:6px 10px;border-bottom:1px solid #393044;text-align:right}td:first-child,th:first-child{text-align:left}th{color:#39ff14}.scroll{max-height:420px;overflow:auto;border:1px solid #393044}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#100b19;border:1px solid #493b57;padding:16px}a{color:#39ff14}.pass{color:#39ff14}.hold{color:#cba4ff}
+</style></head><body><main>
+<p class="kicker">RSI-023 · 007W · .dlw</p>
+<h1>Root XLVI — Lineage Finality</h1>
+<p>Finality is not declared by a successor. It requires retained predecessor evidence, a bound successor, an independent witness and resolution of competing histories. Unresolved or incomplete evidence remains HOLD.</p>
+<div class="hero"><p class="kicker">EXACT TERNARY POPULATION</p><div class="big">8,862,938,119,652,501,095,929</div><p>3<sup>46</sup> = 3 × 3<sup>45</sup></p></div>
+<div class="grid"><div class="tile"><strong>46</strong>ternary coordinates</div><div class="tile"><strong>360</strong>clock phases per cycle</div><div class="tile"><strong>∞</strong>generation-index horizon</div></div>
+<h2>1. Recursive architecture</h2>
+<pre>{{ ROOT_XLVI : LINEAGE_FINALITY
+  {{ i
+     DEFINE_SELF
+     REFINE_SELF
+     FINE_SELF
+     [[ id
+        PAST       : PREDECESSOR_RETAINED
+        PRESENT    : SUCCESSOR_BOUND
+        FUTURE     : FINALITY_CONDITIONAL
+        CLOCK      : 360 PHASES
+        GENERATION : UNBOUNDED
+        (( sid
+           RECEIVE : PREDECESSOR_HISTORY
+           MIRROR  : COMPETING_HISTORIES
+           REFLECT : INDEPENDENT_WITNESS
+        ))
+     ]]
+  }}
+  -1 : REFUSE
+   0 : HOLD
+  +1 : ACCEPT
+  ERROR : {{[[((STOP_AND_ASSESS))]]}}
+}}</pre>
+<h2>2. Temporal state space</h2>
+<pre>x ∈ {−1,0,+1}⁴⁶
+τ ∈ ℤ/360ℤ
+g ∈ ℕ
+
+Ω₄₆ = {−1,0,+1}⁴⁶ × ℤ/360ℤ × ℕ</pre>
+<p>The phase-indexed state count per generation is <strong>3,190,657,723,074,900,394,534,440</strong>. The generation index is unbounded and is distinct from both the identity coordinates and the 360 clock phases.</p>
+<h2>3. Four lineage-finality gates</h2>
+<div class="grid">
+<div class="tile"><strong>01</strong>Exact predecessor history retained</div>
+<div class="tile"><strong>02</strong>Successor identity and parent binding verified</div>
+<div class="tile"><strong>03</strong>Independent witness attests to the same commitment</div>
+<div class="tile"><strong>04</strong>Competing histories reconciled or explicitly held</div>
+</div>
+<p>A stale predecessor pin, missing witness, altered history, replay, or unresolved competing branch cannot be promoted to finality. This specification does not itself implement signatures, separate administration or external custody.</p>
+<h2>4. Exact adjacent-transition census</h2>
+<p>For exactly k adjacent changes in a ternary word of length 46:</p>
+<pre>N(k) = 3 × C(45,k) × 2^k</pre>
+<div class="scroll"><table><thead><tr><th>k</th><th>Exact configurations</th></tr></thead><tbody><tr><td>0</td><td>3</td></tr><tr><td>1</td><td>270</td></tr><tr><td>2</td><td>11,880</td></tr><tr><td>3</td><td>340,560</td></tr><tr><td>4</td><td>7,151,760</td></tr><tr><td>5</td><td>117,288,864</td></tr><tr><td>6</td><td>1,563,851,520</td></tr><tr><td>7</td><td>17,425,774,080</td></tr><tr><td>8</td><td>165,544,853,760</td></tr><tr><td>9</td><td>1,361,146,575,360</td></tr><tr><td>10</td><td>9,800,255,342,592</td></tr><tr><td>11</td><td>62,365,261,271,040</td></tr><tr><td>12</td><td>353,403,147,202,560</td></tr><tr><td>13</td><td>1,794,200,593,489,920</td></tr><tr><td>14</td><td>8,202,059,855,953,920</td></tr><tr><td>15</td><td>33,901,847,404,609,536</td></tr><tr><td>16</td><td>127,131,927,767,285,760</td></tr><tr><td>17</td><td>433,744,224,147,210,240</td></tr><tr><td>18</td><td>1,349,426,475,124,654,080</td></tr><tr><td>19</td><td>3,835,212,087,196,385,280</td></tr><tr><td>20</td><td>9,971,551,426,710,601,728</td></tr><tr><td>21</td><td>23,741,789,111,215,718,400</td></tr><tr><td>22</td><td>51,800,267,151,743,385,600</td></tr><tr><td>23</td><td>103,600,534,303,486,771,200</td></tr><tr><td>24</td><td>189,934,312,889,725,747,200</td></tr><tr><td>25</td><td>319,089,645,654,739,255,296</td></tr><tr><td>26</td><td>490,907,147,161,137,315,840</td></tr><tr><td>27</td><td>690,906,355,263,822,888,960</td></tr><tr><td>28</td><td>888,308,171,053,486,571,520</td></tr><tr><td>29</td><td>1,041,464,752,269,604,945,920</td></tr><tr><td>30</td><td>1,110,895,735,754,245,275,648</td></tr><tr><td>31</td><td>1,075,060,389,439,592,202,240</td></tr><tr><td>32</td><td>940,677,840,759,643,176,960</td></tr><tr><td>33</td><td>741,140,116,962,143,109,120</td></tr><tr><td>34</td><td>523,157,729,620,336,312,320</td></tr><tr><td>35</td><td>328,842,001,475,639,967,744</td></tr><tr><td>36</td><td>182,690,000,819,799,982,080</td></tr><tr><td>37</td><td>88,876,216,615,037,829,120</td></tr><tr><td>38</td><td>37,421,564,890,542,243,840</td></tr><tr><td>39</td><td>13,433,382,268,399,779,840</td></tr><tr><td>40</td><td>4,030,014,680,519,933,952</td></tr><tr><td>41</td><td>982,930,409,882,910,720</td></tr><tr><td>42</td><td>187,224,839,977,697,280</td></tr><tr><td>43</td><td>26,124,396,275,957,760</td></tr><tr><td>44</td><td>2,374,945,115,996,160</td></tr><tr><td>45</td><td>105,553,116,266,496</td></tr></tbody></table></div>
+<p>The maximum class occurs at <strong>k = 30</strong>, containing <strong>1,110,895,735,754,245,275,648</strong> configurations. The distribution sums exactly to 3⁴⁶.</p>
+<h2>5. Conservative regulator and polarity mirror</h2>
+<table><tbody><tr><td>−1 · Refuse</td><td>8,862,938,049,283,756,918,265</td></tr><tr><td>0 · Hold</td><td>70,368,744,177,663</td></tr><tr><td>+1 · Accept</td><td>1</td></tr><tr><th>Total</th><th>8,862,938,119,652,501,095,929</th></tr></tbody></table>
+<p>Polarity reversal M(x)=−x partitions the population into <strong>4,431,469,059,826,250,547,964</strong> complementary pairs and one fixed point: the all-zero vector.</p>
+<h2>6. Verification boundary</h2>
+<p class="pass">Six executable arithmetic assertions verify population conservation, transition distribution, regulator partition, mirror pairing, peak-class location and temporal-axis separation.</p>
+<p class="hold">HOLD: no individual enumeration of all 3⁴⁶ vectors; no cryptographic finality or external custody established; no live clock execution; no crash-durability test; historical RSI harness not run.</p>
+<p><a href="rsi-023-007w-root-xlvi-census.json">Machine-readable census</a> · <a href="rsi-023-007w-root-xlvi.py">Python verifier</a></p>
+<p class="kicker">HEGEMONIC · DIODIC · TEMPORAL</p>
+</main></body></html>
