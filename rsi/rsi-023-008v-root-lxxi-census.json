@@ -1,0 +1,24 @@
+{
+  "root": 71,
+  "population": "7509466514979724803946715958257547",
+  "refuse": "7509466514977363620705281135650699",
+  "hold": "2361183241434822606847",
+  "mirror_pairs": "3754733257489862401973357979128773",
+  "peak": "756439340680607474719222294118400",
+  "peak_indices": [
+    47
+  ],
+  "checks": 216040,
+  "cases": 36006,
+  "maxResidual": 1.4551915228366852e-11,
+  "accelerations": [
+    0.125,
+    0.25,
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "next": "22528399544939174411840147874772641",
+  "scope": "Normalized c=1, six accelerations and rapidity 0..6; floating point identities, not independent numerical differentiation or physical experiment."
+}
