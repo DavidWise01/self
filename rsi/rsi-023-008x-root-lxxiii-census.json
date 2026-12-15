@@ -1,0 +1,28 @@
+{
+  "root": 73,
+  "population": "67585198634817523235520443624317923",
+  "refuse": "67585198634808078502554704333890531",
+  "hold": "9444732965739290427391",
+  "accept": "1",
+  "mirror_pairs": "33792599317408761617760221812158961",
+  "peak": "6713399148540391338133097860300800",
+  "peak_indices": [
+    48
+  ],
+  "checks": 126005,
+  "cases": 25200,
+  "flat": 7200,
+  "curved": 18000,
+  "maxError": 5.4825828376550944e-14,
+  "models": [
+    "Cartesian",
+    "Rindler",
+    "Exponential -1",
+    "Exponential -0.5",
+    "Exponential 0.5",
+    "Exponential 1",
+    "Quadratic"
+  ],
+  "next": "202755595904452569706561330872953769",
+  "scope": "Two-dimensional Lorentzian metrics, analytical derivatives, floating-point tensor contraction. No independent differentiation, four-dimensional gravity solution or physical measurement."
+}
