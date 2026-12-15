@@ -1,0 +1,24 @@
+{
+  "root": 81,
+  "population": "443426488243037769948249630619149892803",
+  "refuse": "443426488243035352096610401360800480451",
+  "hold": "2417851639229258349412351",
+  "accept": "1",
+  "mirror_pairs": "221713244121518884974124815309574946401",
+  "peak": "41546237041526278271364055098174996480",
+  "peak_indices": [
+    54
+  ],
+  "checks": 3234852,
+  "constructed": 7260,
+  "exhaustive": 6561,
+  "grids": 121,
+  "vertices": 381984,
+  "next": "1330279464729113309844748891857449678409",
+  "scope": "Constructed integer Hodge fields on 121 periodic grids; exhaustive arbitrary ternary 1-cochains on 2x2 periodic grid solved exactly with scaled Walsh inversion. No universal computational solver or physical claims.",
+  "predecessor": {
+    "root": 80,
+    "commit": "baefd7e5779e85689306e2938b19bf3ceb292f42",
+    "blob": "2552d80ecc56ddff80a49e882ef5067b6709121e"
+  }
+}
