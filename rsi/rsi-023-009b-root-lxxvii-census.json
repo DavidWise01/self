@@ -1,0 +1,17 @@
+{
+  "root": 77,
+  "population": "5474401089420219382077155933569751763",
+  "refuse": "5474401089420068266349704104922913491",
+  "hold": "151115727451828646838271",
+  "accept": "1",
+  "mirror_pairs": "2737200544710109691038577966784875881",
+  "peak": "529402054690334644831350702087340032",
+  "peak_indices": [
+    51
+  ],
+  "checks": 23443754,
+  "cases": 190625,
+  "samples": 11628125,
+  "next": "16423203268260658146231467800709255289",
+  "scope": "Exact scaled integer samples of piecewise linear lifted homotopies with short increments; continuous interpolation justified analytically, not exhaustive arbitrary loops."
+}
