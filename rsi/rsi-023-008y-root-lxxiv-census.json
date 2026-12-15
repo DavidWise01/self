@@ -1,0 +1,37 @@
+{
+  "root": 74,
+  "population": "202755595904452569706561330872953769",
+  "refuse": "202755595904433680240629852292098985",
+  "hold": "18889465931478580854783",
+  "accept": "1",
+  "mirror_pairs": "101377797952226284853280665436476884",
+  "peak": "20003189299732594599335352808243200",
+  "peak_indices": [
+    49
+  ],
+  "checks": 3604,
+  "cases": 900,
+  "steps": 126000,
+  "maxError": 0.000004519597325725044,
+  "maxEnergy": 6.508382099923438e-8,
+  "ks": [
+    -1,
+    -0.25,
+    0,
+    0.25,
+    1
+  ],
+  "res": [
+    60,
+    120,
+    240
+  ],
+  "dur": [
+    0.5,
+    1,
+    2,
+    3
+  ],
+  "next": "608266787713357709119683992618861307",
+  "scope": "Scalar constant-coefficient Jacobi equation, RK4 against analytical solutions; no full spacetime geodesic integration or physical measurement."
+}
