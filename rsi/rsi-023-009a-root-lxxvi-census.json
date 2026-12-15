@@ -1,0 +1,18 @@
+{
+  "root": 76,
+  "population": "1824800363140073127359051977856583921",
+  "refuse": "1824800363139997569495326063533164785",
+  "hold": "75557863725914323419135",
+  "accept": "1",
+  "mirror_pairs": "912400181570036563679525988928291960",
+  "peak": "177628320981625440042097932937199616",
+  "peak_indices": [
+    50
+  ],
+  "checks": 50005,
+  "cases": 10000,
+  "zero": 16,
+  "nonzero": 9984,
+  "next": "5474401089420219382077155933569751763",
+  "scope": "Discrete 60-period torus, known short increments, bounded winding pairs and origins. Wrapped samples alone cannot detect hidden full turns. No durable custody."
+}
