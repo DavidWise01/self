@@ -1,0 +1,31 @@
+{
+  "root": 72,
+  "population": "22528399544939174411840147874772641",
+  "refuse": "22528399544934452045357278229558945",
+  "hold": "4722366482869645213695",
+  "accept": "1",
+  "mirror_pairs": "11264199772469587205920073937386320",
+  "peak": "2237799716180130446044365953433600",
+  "peak_indices": [
+    47,
+    48
+  ],
+  "checks": 672068,
+  "cases": 96008,
+  "maxRhoError": 5.619282816837767e-12,
+  "maxEtaError": 6.212808045802376e-12,
+  "maxMetricError": 1.4551915228366852e-11,
+  "radii": [
+    0.125,
+    0.25,
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "invalid": 8,
+  "next": "67585198634817523235520443624317923",
+  "scope": "Analytical Jacobian and floating-point inverse checks in right Rindler wedge, c=1, bounded rapidities. Not independent numerical differentiation or physical experiment."
+}
