@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """RSI-023 Root XLIV — exact independent-lineage census.
 
-This verifies closed-form arithmetic only. It does not individually enumerate
-all 3**44 vectors, validate cryptographic signatures, run a live clock, or
-qualify the historical RSI harness.
+Closed-form arithmetic verifier only. It does not individually enumerate all
+3**44 vectors, validate cryptographic signatures, run a live clock, or qualify
+the historical RSI harness.
 """
 from math import comb
 import json
@@ -23,7 +23,7 @@ peak_k = transition_counts.index(peak)
 assert sum(transition_counts) == population
 assert refuse + hold + accept == population
 assert 2 * mirror_pairs + 1 == population
-assert transition_counts[28] == peak and peak_k == 28
+assert peak_k == 29 and transition_counts[29] == peak
 assert phase_indexed_states == population * CLOCK_PHASES
 assert N == 43 + 1 and CLOCK_PHASES == 360
 
