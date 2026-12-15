@@ -1,0 +1,22 @@
+{
+  "root": 80,
+  "population": "147808829414345923316083210206383297601",
+  "refuse": "147808829414344714390263595577208591425",
+  "hold": "1208925819614629174706175",
+  "accept": "1",
+  "mirror_pairs": "73904414707172961658041605103191648800",
+  "peak": "14021855001515118916585368595634061312",
+  "peak_indices": [
+    53
+  ],
+  "checks": 820384,
+  "cases": 7260,
+  "faces": 355740,
+  "periodChecks": 101640,
+  "changed": 355696,
+  "closed": 3630,
+  "exact": 121,
+  "nonexact": 3509,
+  "next": "443426488243037769948249630619149892803",
+  "scope": "Bounded integer additive gauge fields on periodic square lattices; closed-field exactness tested by potential reconstruction; no physical gauge theory or durable custody."
+}
