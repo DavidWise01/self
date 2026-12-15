@@ -1,0 +1,83 @@
+{
+  "schema": "rsi023-root-xliv-census-v1",
+  "root": "XLIV",
+  "sequence": "RSI-023 · 007U",
+  "coordinate_count": 44,
+  "ternary_population": "984770902183611232881",
+  "adjacent_transition_formula": "N(k) = 3 * C(43,k) * 2^k",
+  "adjacent_transition_counts": [
+    "3",
+    "258",
+    "10836",
+    "296184",
+    "5923680",
+    "92409408",
+    "1170519168",
+    "12374059776",
+    "111366537984",
+    "866184184320",
+    "5890052453376",
+    "35340314720256",
+    "188481678508032",
+    "898912620576768",
+    "3852482659614720",
+    "14896266283843584",
+    "52136931993452544",
+    "165611431038025728",
+    "478433022998740992",
+    "1259034271049318400",
+    "3021682250518364160",
+    "6618923024944988160",
+    "13237846049889976320",
+    "24173458004146913280",
+    "40289096673578188800",
+    "61239426943838846976",
+    "84793052691469172736",
+    "106776436722590810112",
+    "122030213397246640128",
+    "126238151790255144960",
+    "117822275004238135296",
+    "98818682261619081216",
+    "74114011696214310912",
+    "49409341130809540608",
+    "29064318312240906240",
+    "14947363703438180352",
+    "6643272757083635712",
+    "2513670772950564864",
+    "793790770405441536",
+    "203536094975754240",
+    "40707218995150848",
+    "5957153999290368",
+    "567347999932416",
+    "26388279066624"
+  ],
+  "maximum_transition_class": {
+    "k": 29,
+    "count": "126238151790255144960"
+  },
+  "conservative_regulator": {
+    "refuse": "984770884591425188465",
+    "hold": "17592186044415",
+    "accept": "1",
+    "total": "984770902183611232881"
+  },
+  "polarity_mirror": {
+    "complementary_pairs": "492385451091805616440",
+    "fixed_points": 1
+  },
+  "temporal_axes": {
+    "clock_phase_count": 360,
+    "phase_space": "Z/360Z",
+    "generation_index": "N (unbounded)",
+    "phase_indexed_states_per_generation": "354517524786100043837160",
+    "total_states_over_all_generations": "unbounded"
+  },
+  "lineage_model": {
+    "predecessor_digest": "required",
+    "successor_digest": "required",
+    "independent_witness": "required",
+    "missing_or_untrusted_evidence": "HOLD",
+    "cryptographic_signature_validation": "not implemented by this census"
+  },
+  "qualification_boundary": "Closed-form exact arithmetic; not individual enumeration of all 3^44 vectors, not live clock execution, not cryptographic lineage verification, and not validation of the historical RSI harness."
+}
