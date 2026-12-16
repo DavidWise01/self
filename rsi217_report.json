@@ -1,0 +1,16 @@
+{
+  "generation": 217,
+  "families": 1680,
+  "nondegenerate": 36,
+  "checks": {
+    "finite_endpoint": 36,
+    "ambient_bound": 1980,
+    "positive": 1980,
+    "lower_bound": 1980,
+    "additivity": 396
+  },
+  "total": 6372,
+  "failures": 0,
+  "endpoint_distance_min": 2.269341539358455,
+  "endpoint_distance_max": 2.413671504201426
+}
