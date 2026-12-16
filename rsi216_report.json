@@ -1,0 +1,16 @@
+{
+  "generation": 216,
+  "feasible": 1680,
+  "ambiguous": 36,
+  "checks": {
+    "predecessor": 1,
+    "positive_support": 3564,
+    "normalization": 3564,
+    "fisher_lower_bound": 3564,
+    "entropy_curvature_fd": 3564,
+    "local_kl_metric": 3564
+  },
+  "total": 17821,
+  "failures": 0,
+  "max_relative_curvature_error": 2.214142635903471e-7
+}
