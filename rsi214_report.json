@@ -1,0 +1,16 @@
+{
+  "generation": 214,
+  "unique": 1644,
+  "ambiguous": 36,
+  "checks": {
+    "predecessor": 1,
+    "nonnegative": 1680,
+    "normalization": 1680,
+    "constraints": 1680,
+    "entropy_dominance": 169680,
+    "stationarity": 36
+  },
+  "total": 174757,
+  "failures": 0,
+  "predecessor_sha256": "5cbd57a20ad29cc760cf5995e3aec2b6a210c07fd9ae70cd1032c981d0e2b91c"
+}
