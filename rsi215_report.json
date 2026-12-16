@@ -1,0 +1,14 @@
+{
+  "generation": 215,
+  "feasible": 1680,
+  "ambiguous": 36,
+  "checks": {
+    "predecessor": 1,
+    "entropy_identity": 169680,
+    "nonnegative_kl": 169680,
+    "pinsker": 169680
+  },
+  "total": 509041,
+  "failures": 0,
+  "max_identity_error": 1.2212453270876722e-15
+}
