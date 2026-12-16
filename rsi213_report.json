@@ -1,0 +1,23 @@
+{
+  "generation": 213,
+  "denominator": 6,
+  "configurations": 117649,
+  "atomic_distributions": 1716,
+  "feasible": 1680,
+  "widths": {
+    "0": 1644,
+    "1": 36
+  },
+  "checks": {
+    "feasibility_equivalence": 117649,
+    "exact_interval": 1680,
+    "frechet_nesting": 1680,
+    "nonnegative": 3360,
+    "normalization": 3360,
+    "marginal_reconstruction": 3360,
+    "predecessor": 1
+  },
+  "total": 131090,
+  "failures": 0,
+  "predecessor_sha256": "6866f9c95b6fc478c3f92a07d1ec16156673c5acc1feed5e65ca5e856a27fe89"
+}
