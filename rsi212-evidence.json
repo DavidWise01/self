@@ -1,0 +1,19 @@
+{
+  "generation": 212,
+  "predecessor_sha256": "c3c106de5712eb61b0224c1f5d1ed0f194032fe37e82ddf873dc6f027d8ee498",
+  "checks": {
+    "marginals": 18522,
+    "sharpness": 18522,
+    "ordered_bounds": 9261,
+    "posterior_containment": 13623,
+    "minimax": 3990,
+    "hold_tie": 3990
+  },
+  "total": 67908,
+  "failures": 0,
+  "decisions": {
+    "HOLD": 2488,
+    "A": 1502
+  },
+  "local_report_sha256": "6866f9c95b6fc478c3f92a07d1ec16156673c5acc1feed5e65ca5e856a27fe89"
+}
